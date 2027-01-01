@@ -13,6 +13,7 @@
 | 문서 | 내용 |
 | --- | --- |
 | [docs/plan.md](docs/plan.md) | 1장 기획서 (초안) |
+| [docs/data-sources.md](docs/data-sources.md) | 데이터와 지도를 어디서 가져올지 조사한 결과 |
 | [docs/decisions.md](docs/decisions.md) | 무엇을 왜 정했는지 적은 기록 |
 | [docs/toolfit-log.md](docs/toolfit-log.md) | 개발하면서 툴핏을 써 본 기록 |
 | [CLAUDE.md](CLAUDE.md) | AI와 함께 일할 때 지키는 규칙 |
