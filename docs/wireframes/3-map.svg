@@ -32,8 +32,10 @@
 <circle cx="72" cy="675" r="10" fill="#fff" stroke="#222" stroke-dasharray="4 3"/>
 <text x="72" y="678.6" font-size="10" font-weight="700" fill="#222" text-anchor="middle">?</text>
 <text x="90" y="680" font-size="13" font-weight="400" fill="#111" text-anchor="start">조건에 맞는지 확인이 필요한 곳이에요</text>
-<rect x="140" y="706" width="100" height="38" rx="8" fill="#222" stroke="#555"/>
-<text x="190.0" y="730.04" font-size="14" font-weight="400" fill="#fff" text-anchor="middle">목록 보기</text>
+<path d="M20 708 H360 V744 Q360 764 340 764 H40 Q20 764 20 744 Z" fill="#fff" stroke="#222"/>
+<text x="105" y="741" font-size="15" font-weight="700" fill="#111" text-anchor="middle">목록</text>
+<rect x="237" y="717" width="76" height="38" rx="10" fill="#222" stroke="#555"/>
+<text x="275" y="741" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">지도</text>
 <text x="570" y="28" font-size="15" font-weight="700" fill="#111" text-anchor="middle">숫자 핀을 눌렀을 때</text>
 <clipPath id="c400"><rect x="400" y="44" width="340" height="720" rx="20"/></clipPath><g clip-path="url(#c400)"><rect x="400" y="44" width="340" height="720" fill="#ececec"/>
 <path d="M390 250 L750 190" stroke="#fff" stroke-width="12" fill="none"/>
@@ -56,14 +58,13 @@
 <text x="475" y="248" font-size="13" font-weight="700" fill="#111" text-anchor="middle">○○ 자치회관</text>
 <circle cx="635" cy="160" r="15" fill="#222" stroke="#222"/>
 <text x="635" y="165.4" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<circle cx="665" cy="290" r="15" fill="#222" stroke="#222"/>
-<text x="665" y="295.4" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<circle cx="685" cy="255" r="15" fill="#222" stroke="#222"/>
+<text x="685" y="260.4" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">1</text>
 <rect x="583" y="238" width="14" height="14" fill="#222" transform="rotate(45 590 245)"/>
 <text x="590" y="275" font-size="12" font-weight="400" fill="#555" text-anchor="middle">출발 주소</text>
-<rect x="520" y="304" width="100" height="36" rx="8" fill="#222" stroke="#555"/>
-<text x="570.0" y="327.04" font-size="14" font-weight="400" fill="#fff" text-anchor="middle">목록 보기</text>
-<path d="M400 376 Q400 356 420 356 H720 Q740 356 740 376 V744 Q740 764 720 764 H420 Q400 764 400 744 Z" fill="#fff" stroke="#222"/>
-<line x1="552" y1="368" x2="588" y2="368" stroke="#999" stroke-width="4" stroke-linecap="round"/>
+<path d="M400 318 Q400 298 420 298 H720 Q740 298 740 318 V744 Q740 764 720 764 H420 Q400 764 400 744 Z" fill="#fff" stroke="#222"/>
+<line x1="552" y1="310" x2="588" y2="310" stroke="#999" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(0 -58)">
 <text x="416" y="402" font-size="18" font-weight="700" fill="#111" text-anchor="start">○○ 자치회관</text>
 <text x="416" y="423" font-size="12" font-weight="400" fill="#555" text-anchor="start">○○동 · 직선 0.7km · 2026년 12월 기준</text>
 <text x="416" y="454" font-size="14" font-weight="700" fill="#111" text-anchor="start">조건에 맞는 수업 2개</text>
@@ -88,6 +89,11 @@
 <text x="526.0" y="706.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">필라테스 3</text>
 <rect x="574" y="688" width="84" height="28" rx="8" fill="#fff" stroke="#555"/>
 <text x="616.0" y="706.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">배드민턴 3</text>
+</g>
+<path d="M400 708 H740 V744 Q740 764 720 764 H420 Q400 764 400 744 Z" fill="#fff" stroke="#222"/>
+<text x="485" y="741" font-size="15" font-weight="700" fill="#111" text-anchor="middle">목록</text>
+<rect x="617" y="717" width="76" height="38" rx="10" fill="#222" stroke="#555"/>
+<text x="655" y="741" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">지도</text>
 <text x="950" y="28" font-size="15" font-weight="700" fill="#111" text-anchor="middle">물음표 핀을 눌렀을 때</text>
 <clipPath id="c780"><rect x="780" y="44" width="340" height="720" rx="20"/></clipPath><g clip-path="url(#c780)"><rect x="780" y="44" width="340" height="720" fill="#ececec"/>
 <path d="M770 250 L1130 190" stroke="#fff" stroke-width="12" fill="none"/>
@@ -118,15 +124,19 @@
 <text x="900" y="508" font-size="13" font-weight="700" fill="#111" text-anchor="middle">△△ 탁구장</text>
 <rect x="923" y="328" width="14" height="14" fill="#222" transform="rotate(45 930 335)"/>
 <text x="930" y="365" font-size="12" font-weight="400" fill="#555" text-anchor="middle">출발 주소</text>
-<rect x="900" y="532" width="100" height="36" rx="8" fill="#222" stroke="#555"/>
-<text x="950.0" y="555.04" font-size="14" font-weight="400" fill="#fff" text-anchor="middle">목록 보기</text>
-<path d="M780 604 Q780 584 800 584 H1100 Q1120 584 1120 604 V744 Q1120 764 1100 764 H800 Q780 764 780 744 Z" fill="#fff" stroke="#222"/>
-<line x1="932" y1="596" x2="968" y2="596" stroke="#999" stroke-width="4" stroke-linecap="round"/>
+<path d="M780 546 Q780 526 800 526 H1100 Q1120 526 1120 546 V744 Q1120 764 1100 764 H800 Q780 764 780 744 Z" fill="#fff" stroke="#222"/>
+<line x1="932" y1="538" x2="968" y2="538" stroke="#999" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(0 -58)">
 <text x="796" y="630" font-size="18" font-weight="700" fill="#111" text-anchor="start">△△ 탁구장</text>
 <text x="796" y="651" font-size="12" font-weight="400" fill="#555" text-anchor="start">△△동 · 직선 1.5km</text>
 <rect x="796" y="666" width="308" height="80" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
 <text x="808" y="690" font-size="14" font-weight="400" fill="#111" text-anchor="start">수업 이름 확인 필요</text>
 <text x="808" y="711" font-size="13" font-weight="400" fill="#555" text-anchor="start">요일·시간, 대상 확인 필요</text>
 <text x="808" y="734" font-size="15" font-weight="700" fill="#111" text-anchor="start">금액 확인 필요</text>
+</g>
+<path d="M780 708 H1120 V744 Q1120 764 1100 764 H800 Q780 764 780 744 Z" fill="#fff" stroke="#222"/>
+<text x="865" y="741" font-size="15" font-weight="700" fill="#111" text-anchor="middle">목록</text>
+<rect x="997" y="717" width="76" height="38" rx="10" fill="#222" stroke="#555"/>
+<text x="1035" y="741" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">지도</text>
 <text x="570" y="786" font-size="13" font-weight="400" fill="#555" text-anchor="middle">숫자는 조건에 맞는 수업 수입니다. 이름, 시간, 금액은 모두 예시입니다.</text>
 </svg>

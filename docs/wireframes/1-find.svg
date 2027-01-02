@@ -47,8 +47,10 @@
 <text x="48" y="629" font-size="13" font-weight="400" fill="#111" text-anchor="start">수업 이름 확인 필요</text>
 <text x="48" y="650" font-size="13" font-weight="400" fill="#555" text-anchor="start">요일·시간, 대상 확인 필요</text>
 <text x="48" y="676" font-size="16" font-weight="700" fill="#111" text-anchor="start">금액 확인 필요</text>
-<rect x="140" y="786" width="100" height="38" rx="8" fill="#222" stroke="#555"/>
-<text x="190.0" y="810.04" font-size="14" font-weight="400" fill="#fff" text-anchor="middle">지도 보기</text>
+<path d="M20 788 H360 V824 Q360 844 340 844 H40 Q20 844 20 824 Z" fill="#fff" stroke="#222"/>
+<rect x="67" y="797" width="76" height="38" rx="10" fill="#222" stroke="#555"/>
+<text x="105" y="821" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">목록</text>
+<text x="275" y="821" font-size="15" font-weight="700" fill="#111" text-anchor="middle">지도</text>
 <text x="416" y="80" font-size="19" font-weight="700" fill="#111" text-anchor="start">조건 설정</text>
 <text x="724" y="80" font-size="22" font-weight="400" fill="#111" text-anchor="end">×</text>
 <line x1="416" y1="100" x2="724" y2="100" stroke="#aaa"/>
