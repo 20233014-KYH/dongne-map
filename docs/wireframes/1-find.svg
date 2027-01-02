@@ -6,40 +6,50 @@
 <text x="36" y="80" font-size="19" font-weight="700" fill="#111" text-anchor="start">수업 찾기</text>
 <rect x="260" y="60" width="84" height="28" rx="8" fill="#fff" stroke="#555"/>
 <text x="302.0" y="78.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">조건 설정</text>
-<rect x="36" y="104" width="92" height="28" rx="8" fill="#fff" stroke="#555"/>
-<text x="82.0" y="122.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">탁구, 복싱 ×</text>
-<rect x="134" y="104" width="58" height="28" rx="8" fill="#fff" stroke="#555"/>
-<text x="163.0" y="122.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">평일 ×</text>
-<rect x="198" y="104" width="110" height="28" rx="8" fill="#fff" stroke="#555"/>
-<text x="253.0" y="122.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">10:00~12:00 ×</text>
-<text x="36" y="158" font-size="13" font-weight="400" fill="#111" text-anchor="start">조건에 맞는 수업 2개</text>
-<text x="344" y="158" font-size="13" font-weight="400" fill="#111" text-anchor="end">정렬 ▾</text>
-<rect x="36" y="172" width="308" height="138" rx="8" fill="#fff" stroke="#555"/>
-<text x="48" y="199" font-size="17" font-weight="700" fill="#111" text-anchor="start">○○ 자치회관</text>
-<rect x="286" y="182" width="46" height="24" rx="8" fill="#fff" stroke="#555"/>
-<text x="309.0" y="198.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">탁구</text>
-<text x="48" y="222" font-size="13" font-weight="400" fill="#555" text-anchor="start">탁구 교실</text>
-<text x="48" y="243" font-size="13" font-weight="400" fill="#555" text-anchor="start">화, 목 10:00~12:00</text>
-<text x="48" y="264" font-size="13" font-weight="400" fill="#555" text-anchor="start">성인</text>
-<text x="48" y="294" font-size="16" font-weight="700" fill="#111" text-anchor="start">30,000원<tspan font-size="12" font-weight="400" fill="#555"> · 기간 확인 필요</tspan></text>
-<rect x="36" y="320" width="308" height="138" rx="8" fill="#fff" stroke="#555"/>
-<text x="48" y="347" font-size="17" font-weight="700" fill="#111" text-anchor="start">□□ 복싱클럽</text>
-<rect x="286" y="330" width="46" height="24" rx="8" fill="#fff" stroke="#555"/>
-<text x="309.0" y="346.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">복싱</text>
-<text x="48" y="370" font-size="13" font-weight="400" fill="#555" text-anchor="start">성인 오전반</text>
-<text x="48" y="391" font-size="13" font-weight="400" fill="#555" text-anchor="start">월, 수, 금 11:00~12:00</text>
-<text x="48" y="412" font-size="13" font-weight="400" fill="#555" text-anchor="start">성인</text>
-<text x="48" y="442" font-size="16" font-weight="700" fill="#111" text-anchor="start">1회 20,000원</text>
-<line x1="36" y1="480" x2="344" y2="480" stroke="#aaa"/>
-<text x="36" y="506" font-size="13" font-weight="400" fill="#111" text-anchor="start">확인 필요 1개</text>
-<rect x="36" y="520" width="308" height="138" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
-<text x="48" y="547" font-size="17" font-weight="700" fill="#111" text-anchor="start">△△ 복싱짐</text>
-<rect x="286" y="530" width="46" height="24" rx="8" fill="#fff" stroke="#555"/>
-<text x="309.0" y="546.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">복싱</text>
-<text x="48" y="570" font-size="13" font-weight="400" fill="#555" text-anchor="start">수업 이름 확인 필요</text>
-<text x="48" y="591" font-size="13" font-weight="400" fill="#555" text-anchor="start">요일·시간 확인 필요</text>
-<text x="48" y="612" font-size="13" font-weight="400" fill="#555" text-anchor="start">대상 확인 필요</text>
-<text x="48" y="642" font-size="16" font-weight="700" fill="#111" text-anchor="start">금액 확인 필요</text>
+<text x="36" y="112" font-size="13" font-weight="400" fill="#111" text-anchor="start">출발 주소: ○○로 00</text>
+<text x="344" y="112" font-size="13" font-weight="400" fill="#555" text-anchor="end">바꾸기</text>
+<rect x="36" y="128" width="84" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="78.0" y="146.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">탁구, 복싱 ×</text>
+<rect x="126" y="128" width="52" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="152.0" y="146.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">성인 ×</text>
+<rect x="184" y="128" width="52" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="210.0" y="146.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">평일 ×</text>
+<rect x="242" y="128" width="102" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="293.0" y="146.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">10:00~12:00 ×</text>
+<text x="36" y="182" font-size="13" font-weight="400" fill="#111" text-anchor="start">조건에 맞는 수업 2개</text>
+<text x="344" y="182" font-size="13" font-weight="400" fill="#111" text-anchor="end">정렬 ▾</text>
+<rect x="36" y="194" width="308" height="160" rx="8" fill="#fff" stroke="#555"/>
+<text x="48" y="221" font-size="17" font-weight="700" fill="#111" text-anchor="start">○○ 자치회관</text>
+<text x="332" y="221" font-size="13" font-weight="400" fill="#111" text-anchor="end">직선 0.7km</text>
+<rect x="286" y="232" width="46" height="24" rx="8" fill="#fff" stroke="#555"/>
+<text x="309.0" y="248.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">탁구</text>
+<text x="48" y="244" font-size="13" font-weight="400" fill="#555" text-anchor="start">탁구 교실</text>
+<text x="48" y="265" font-size="13" font-weight="400" fill="#555" text-anchor="start">화, 목 10:00~12:00</text>
+<text x="48" y="286" font-size="13" font-weight="400" fill="#555" text-anchor="start">성인</text>
+<text x="48" y="316" font-size="16" font-weight="700" fill="#111" text-anchor="start">30,000원<tspan font-size="12" font-weight="400" fill="#555"> · 기간 확인 필요</tspan></text>
+<rect x="48" y="325" width="38" height="20" rx="8" fill="#222" stroke="#555"/>
+<text x="67.0" y="338.96" font-size="11" font-weight="400" fill="#fff" text-anchor="middle">종료</text>
+<text x="94" y="339" font-size="12" font-weight="400" fill="#555" text-anchor="start">2026년 12월 기준</text>
+<rect x="36" y="364" width="308" height="138" rx="8" fill="#fff" stroke="#555"/>
+<text x="48" y="391" font-size="17" font-weight="700" fill="#111" text-anchor="start">□□ 복싱클럽</text>
+<text x="332" y="391" font-size="13" font-weight="400" fill="#111" text-anchor="end">직선 1.2km</text>
+<rect x="286" y="402" width="46" height="24" rx="8" fill="#fff" stroke="#555"/>
+<text x="309.0" y="418.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">복싱</text>
+<text x="48" y="414" font-size="13" font-weight="400" fill="#555" text-anchor="start">성인 오전반</text>
+<text x="48" y="435" font-size="13" font-weight="400" fill="#555" text-anchor="start">월, 수, 금 11:00~12:00</text>
+<text x="48" y="456" font-size="13" font-weight="400" fill="#555" text-anchor="start">성인</text>
+<text x="48" y="486" font-size="16" font-weight="700" fill="#111" text-anchor="start">1회 20,000원</text>
+<line x1="36" y1="518" x2="344" y2="518" stroke="#aaa"/>
+<text x="36" y="542" font-size="13" font-weight="400" fill="#111" text-anchor="start">확인 필요 1개</text>
+<rect x="36" y="554" width="308" height="138" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
+<text x="48" y="581" font-size="17" font-weight="700" fill="#111" text-anchor="start">△△ 복싱짐</text>
+<text x="332" y="581" font-size="13" font-weight="400" fill="#111" text-anchor="end">직선 1.5km</text>
+<rect x="286" y="592" width="46" height="24" rx="8" fill="#fff" stroke="#555"/>
+<text x="309.0" y="608.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">복싱</text>
+<text x="48" y="604" font-size="13" font-weight="400" fill="#555" text-anchor="start">수업 이름 확인 필요</text>
+<text x="48" y="625" font-size="13" font-weight="400" fill="#555" text-anchor="start">요일·시간 확인 필요</text>
+<text x="48" y="646" font-size="13" font-weight="400" fill="#555" text-anchor="start">대상 확인 필요</text>
+<text x="48" y="676" font-size="16" font-weight="700" fill="#111" text-anchor="start">금액 확인 필요</text>
 <rect x="140" y="786" width="100" height="38" rx="8" fill="#222" stroke="#555"/>
 <text x="190.0" y="810.04" font-size="14" font-weight="400" fill="#fff" text-anchor="middle">지도 보기</text>
 <text x="416" y="80" font-size="19" font-weight="700" fill="#111" text-anchor="start">조건 설정</text>
@@ -103,10 +113,12 @@
 <text x="653.0" y="566.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">끝 12:00</text>
 <line x1="416" y1="596" x2="724" y2="596" stroke="#aaa"/>
 <text x="416" y="622" font-size="15" font-weight="700" fill="#111" text-anchor="start">수강 대상</text>
-<rect x="416" y="636" width="56" height="28" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
-<text x="444.0" y="654.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">성별</text>
-<rect x="478" y="636" width="56" height="28" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
-<text x="506.0" y="654.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">나이</text>
+<rect x="416" y="636" width="52" height="28" rx="8" fill="#222" stroke="#555"/>
+<text x="442.0" y="654.32" font-size="12" font-weight="400" fill="#fff" text-anchor="middle">성인</text>
+<rect x="474" y="636" width="60" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="504.0" y="654.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">어르신</text>
+<rect x="540" y="636" width="52" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="566.0" y="654.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">아동</text>
 <line x1="416" y1="682" x2="724" y2="682" stroke="#aaa"/>
 <text x="416" y="708" font-size="15" font-weight="700" fill="#111" text-anchor="start">거리</text>
 <rect x="416" y="722" width="92" height="28" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
@@ -116,5 +128,5 @@
 <text x="465.0" y="809.68" font-size="13" font-weight="400" fill="#111" text-anchor="middle">모두 지우기</text>
 <rect x="522" y="786" width="202" height="38" rx="8" fill="#222" stroke="#555"/>
 <text x="623.0" y="810.04" font-size="14" font-weight="400" fill="#fff" text-anchor="middle">수업 2개 보기</text>
-<text x="380" y="872" font-size="13" font-weight="400" fill="#555" text-anchor="middle">점선 버튼은 아직 정하지 않은 조건입니다. 이름, 시간, 금액은 모두 예시입니다.</text>
+<text x="380" y="872" font-size="13" font-weight="400" fill="#555" text-anchor="middle">점선 버튼은 넣을지 아직 정하지 않은 조건입니다. 이름, 시간, 금액은 모두 예시입니다.</text>
 </svg>
