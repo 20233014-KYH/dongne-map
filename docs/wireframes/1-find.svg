@@ -36,7 +36,7 @@
 <text x="48" y="412" font-size="13" font-weight="400" fill="#555" text-anchor="start">□□동 · 직선 1.2km</text>
 <text x="48" y="439" font-size="13" font-weight="400" fill="#111" text-anchor="start">성인 오전반</text>
 <text x="48" y="460" font-size="13" font-weight="400" fill="#555" text-anchor="start">월, 수, 금 11:00~12:00 · 성인</text>
-<text x="48" y="486" font-size="16" font-weight="700" fill="#111" text-anchor="start">1회 20,000원</text>
+<text x="48" y="486" font-size="16" font-weight="700" fill="#111" text-anchor="start">1회 20,000원 외 1개</text>
 <line x1="36" y1="518" x2="344" y2="518" stroke="#aaa"/>
 <text x="36" y="542" font-size="13" font-weight="400" fill="#111" text-anchor="start">확인 필요 1개</text>
 <rect x="36" y="554" width="308" height="138" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
@@ -79,16 +79,7 @@
 <text x="500.0" y="301.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">주짓수</text>
 <rect x="536" y="283" width="60" height="28" rx="8" fill="#fff" stroke="#555"/>
 <text x="566.0" y="301.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">태권도</text>
-<line x1="416" y1="324" x2="724" y2="324" stroke="#aaa"/>
-<text x="416" y="350" font-size="15" font-weight="700" fill="#111" text-anchor="start">가격</text>
-<line x1="424" y1="374" x2="716" y2="374" stroke="#222" stroke-width="2"/><circle cx="424" cy="374" r="8" fill="#222"/><circle cx="716" cy="374" r="8" fill="#222"/>
-<text x="416" y="402" font-size="12" font-weight="400" fill="#555" text-anchor="start">0원</text>
-<text x="724" y="402" font-size="12" font-weight="400" fill="#555" text-anchor="end">500,000원+</text>
-<rect x="416" y="414" width="142" height="32" rx="8" fill="#fff" stroke="#555"/>
-<text x="487.0" y="434.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">최소 금액</text>
-<text x="570" y="435" font-size="13" font-weight="400" fill="#111" text-anchor="middle">~</text>
-<rect x="582" y="414" width="142" height="32" rx="8" fill="#fff" stroke="#555"/>
-<text x="653.0" y="434.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">최대 금액</text>
+<g transform="translate(0 -140)">
 <line x1="416" y1="464" x2="724" y2="464" stroke="#aaa"/>
 <text x="416" y="490" font-size="15" font-weight="700" fill="#111" text-anchor="start">요일·시간</text>
 <rect x="416.0" y="504" width="41" height="32" rx="8" fill="#222" stroke="#555"/>
@@ -118,22 +109,30 @@
 <text x="504.0" y="654.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">어르신</text>
 <rect x="540" y="636" width="52" height="28" rx="8" fill="#fff" stroke="#555"/>
 <text x="566.0" y="654.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">아동</text>
-<line x1="416" y1="682" x2="724" y2="682" stroke="#aaa"/>
-<text x="416" y="708" font-size="15" font-weight="700" fill="#111" text-anchor="start">동네 (성동구)</text>
-<rect x="416" y="722" width="56" height="28" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
-<text x="444.0" y="740.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">○○동</text>
-<rect x="478" y="722" width="56" height="28" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
-<text x="506.0" y="740.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">□□동</text>
-<rect x="540" y="722" width="56" height="28" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
-<text x="568.0" y="740.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">△△동</text>
-<rect x="602" y="722" width="56" height="28" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
-<text x="630.0" y="740.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">◇◇동</text>
-<rect x="664" y="722" width="60" height="28" rx="8" fill="#fff" stroke="#555" stroke-dasharray="5 4"/>
-<text x="694.0" y="740.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">더보기</text>
+</g>
+<line x1="416" y1="542" x2="724" y2="542" stroke="#aaa"/>
+<text x="416" y="568" font-size="15" font-weight="700" fill="#111" text-anchor="start">동네 (성동구)</text>
+<text x="724" y="568" font-size="12" font-weight="400" fill="#555" text-anchor="end">전체 선택</text>
+<rect x="416" y="582" width="72" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="452.0" y="600.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">○○동</text>
+<rect x="494" y="582" width="72" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="530.0" y="600.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">□□동</text>
+<rect x="572" y="582" width="72" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="608.0" y="600.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">△△동</text>
+<rect x="650" y="582" width="72" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="686.0" y="600.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">◇◇동</text>
+<rect x="416" y="618" width="72" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="452.0" y="636.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">☆☆동</text>
+<rect x="494" y="618" width="72" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="530.0" y="636.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">▽▽동</text>
+<rect x="572" y="618" width="72" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="608.0" y="636.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">●●동</text>
+<rect x="650" y="618" width="72" height="28" rx="8" fill="#fff" stroke="#555"/>
+<text x="686.0" y="636.32" font-size="12" font-weight="400" fill="#111" text-anchor="middle">더보기</text>
 <line x1="416" y1="772" x2="724" y2="772" stroke="#555"/>
 <rect x="416" y="786" width="98" height="38" rx="8" fill="#fff" stroke="#555"/>
 <text x="465.0" y="809.68" font-size="13" font-weight="400" fill="#111" text-anchor="middle">모두 지우기</text>
 <rect x="522" y="786" width="202" height="38" rx="8" fill="#222" stroke="#555"/>
 <text x="623.0" y="810.04" font-size="14" font-weight="400" fill="#fff" text-anchor="middle">수업 2개 보기</text>
-<text x="380" y="872" font-size="13" font-weight="400" fill="#555" text-anchor="middle">점선 버튼은 넣을지 아직 정하지 않은 조건입니다. 이름, 시간, 금액은 모두 예시입니다.</text>
+<text x="380" y="872" font-size="13" font-weight="400" fill="#555" text-anchor="middle">점선 칸은 조건에 맞는지 확인이 필요한 수업입니다. 이름, 시간, 금액은 모두 예시입니다.</text>
 </svg>
